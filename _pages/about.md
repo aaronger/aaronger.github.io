@@ -31,7 +31,7 @@ I build, evaluate, and combine (mainly probabilistic) forecasts of the incidence
 
 My work has been anchored by the goal of understanding and formalizing how forecasts can
 be structured and presented to best support adaptive public health policy. 
-In order for epidemiogical forecasting to lead to policy that is both just and effective,
+In order for epidemiological forecasting to lead to policy that is both just and effective,
 I see it as crucial that operational statistical methodologies retain a special focus on those 
 populations with the lowest social and political visibility.
 

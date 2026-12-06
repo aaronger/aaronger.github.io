@@ -1,3 +1,5 @@
+# github_users is not displayed (the stats card was removed from _pages/repositories.md);
+# it is still used to hide the owner prefix on your own repo cards.
 github_users:
   - aaronger
 
@@ -8,4 +10,3 @@ github_repos:
   - reichlab/covidEnsembles
   - aaronger/utility-eval-papers
   - aaronger/alloscore
-

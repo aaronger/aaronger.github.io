@@ -7,6 +7,7 @@ nav: false
 nav_order: 3
 display_categories: [work, fun]
 horizontal: false
+published: false # example page; set to true (and nav: true) to enable
 ---
 
 <!-- pages/projects.md -->

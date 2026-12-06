@@ -1,12 +1,8 @@
 ---
-layout: cv
+layout: default
 permalink: /cv/
 title: cv
-nav: false
+nav: true
 nav_order: 5
-cv_pdf: example_pdf.pdf
-description:
-toc:
-  sidebar: left
-published: false
+redirect: /assets/pdf/cv.pdf # the nav link goes straight to the PDF CV
 ---
